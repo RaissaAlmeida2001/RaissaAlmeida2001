@@ -23,7 +23,7 @@
 ## 🌸 Sobre mim
 
 - 💼 Analista de T.I. na **FanTR**, onde eu cuido de consultas em **SQL Server**, relatórios no **SAP Business One**, dashboards de **Power BI** e da plataforma **Salesforce**
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na FATEC Sorocaba
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na FATEC Sorocaba (7/8)
 - 📊 **Certificado Profissional em Análise de Dados do Google**: SQL, R, Tableau, BigQuery e data storytelling
 - 🐍 Uso **Python** para automatizar o que é repetitivo e sobrar tempo pro que é interessante
 - 🌎 Inglês fluente (TOEIC 880) e, nas horas vagas, me aventurando em alemão, francês e japonês
