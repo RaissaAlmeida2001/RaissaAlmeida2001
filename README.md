@@ -27,7 +27,7 @@
 - 📊 **Certificado Profissional em Análise de Dados do Google**: SQL, R, Tableau, BigQuery e data storytelling
 - 🐍 Uso **Python** para automatizar o que é repetitivo e sobrar tempo pro que é interessante
 - 🌎 Inglês fluente (TOEIC 880) e, nas horas vagas, me aventurando em alemão, francês e japonês
-- 🐈 Quatro gatinhas tomando conta do home office: Vavá, Mimi, Lulu e Jojo
+- 🐈 Quatro gatinhos tomando conta do home office: Vavá, Mimi, Lulu e Jojo
 
 ---
 
