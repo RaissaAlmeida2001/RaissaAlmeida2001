@@ -74,10 +74,13 @@ Análise dos atrasos de entrega do e-commerce brasileiro Olist, do tratamento do
 ---
 
 ## 📈 Meus números por aqui
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RaissaAlmeida2001&theme=radical" alt="Resumo do perfil">
+</p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RaissaAlmeida2001&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=DB2777&icon_color=F472B6&text_color=C9D1D9" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaissaAlmeida2001&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=DB2777&text_color=C9D1D9" alt="Linguagens mais usadas">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RaissaAlmeida2001&theme=radical" alt="Linguagens mais usadas">
+  <img height="165" src="https://streak-stats.demolab.com?user=RaissaAlmeida2001&theme=dark&hide_border=true&ring=DB2777&fire=F472B6&currStreakLabel=DB2777" alt="Sequência de contribuições">
 </p>
 
 ---
