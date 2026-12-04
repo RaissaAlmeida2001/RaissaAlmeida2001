@@ -67,11 +67,27 @@
 ## 📌 Projetos em destaque
 
 ### 🚚 [olist-atraso-entrega](https://github.com/RaissaAlmeida2001/olist-atraso-entrega)
-Análise dos atrasos de entrega do e-commerce brasileiro Olist, do tratamento dos dados até as conclusões de negócio.
+
+**DuckDB · SQL · pandas · matplotlib**
+
+Onde está o atraso de entrega no e-commerce brasileiro, em 96 mil pedidos da Olist, do tratamento dos dados até as conclusões de negócio.
+
+- Um pedido atrasado leva 23 dias a mais que um pedido em dia, e 20 desses dias estão no transporte, não no manuseio do vendedor
+- A nota média cai de 4,29 para 1,70 conforme o atraso cresce, e a proporção de detratores vai de 9% a 79%
+- 100 vendedores concentram metade de todo o atraso, então a correção tem endereço
+
+### ⛽ [monitor-combustivel-anp](https://github.com/RaissaAlmeida2001/monitor-combustivel-anp)
+
+**Python · pandas · GitHub Actions · requests**
+
+Pipeline que se atualiza sozinho: todo sábado busca a pesquisa semanal de preços da ANP, trata os dados, refaz os gráficos e reescreve o próprio README com os números novos. Sem servidor e sem clique manual.
+
+- O coletor acha o arquivo da semana mesmo quando a ANP muda o nome dele, e percorre a paginação do portal
+- Semanas recalculadas são substituídas no histórico, então rodar duas vezes não duplica nada
+- Semana sem publicação não é erro: o pipeline termina em verde e avisa que não havia dado novo
 
 > 💭 Mais projetos chegando por aqui. Estou construindo o portfólio de análise de dados aos pouquinhos, um dataset de cada vez.
 
----
 
 ## 📈 Meus números por aqui
 <p align="center">
